@@ -35,7 +35,7 @@ export default function Header() {
                 Contato
               </Button>
               <Button
-                path="https://raw.githubusercontent.com/Luciana-Santos/Lucianadss-portfolio/main/src/assets/curriculo/LUCIANA SANTOS-2026.pdf"
+                path="https://raw.githubusercontent.com/Luciana-Santos/lucianadev-portfolio/16b97d8b35b352359c0d810d980c9bd5888717ec/public/assets/Curriculo_Luciana_Santos_Frontend.pdf"
                 className="flex items-center gap-2 text-ltOrange border-[3px] border-ltOrange hover:bg-dkViolet hover:border-dkViolet"
               >
                 <PiDownloadSimpleBold />
